@@ -1,6 +1,6 @@
 {
-  "version": "2.5.16",
-  "versionCode": 13,
+  "version": "2.5.17",
+  "versionCode": 14,
   "url": "https://github.com/22mo/supernet/releases/download/android-beta/SuperNet.apk",
-  "notes": "حالات المشتركين أسرع، البحث بزر البحث بالكيبورد، تنبيه أحمر واضح للقرض وقت التفعيل، والكارتات المصروفة حسب التاريخ."
+  "notes": "تذكير اليوم بالشغلات ويا الفني، وإشعارات التذاكر توصل بعد ما يرجع النت."
 }
