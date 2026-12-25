@@ -1,6 +1,6 @@
 {
-  "version": "2.5.17",
-  "versionCode": 14,
-  "url": "https://github.com/22mo/supernet/releases/download/android-beta/SuperNet.apk",
-  "notes": "تذكير اليوم بالشغلات ويا الفني، وإشعارات التذاكر توصل بعد ما يرجع النت."
+    "version":  "2.5.24",
+    "versionCode":  15,
+    "url":  "https://github.com/22mo/supernet/releases/download/v2.5.24/SuperNet.apk",
+    "notes":  "إرسال أوامر العمل مباشرة إلى SuperNet HR مع إشعارات الطلبات الجديدة."
 }
