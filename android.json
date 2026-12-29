@@ -1,6 +1,6 @@
 {
-    "version":  "2.5.25",
-    "versionCode":  16,
-    "url":  "https://github.com/22mo/supernet/releases/download/v2.5.25/SuperNet-2.5.25.apk",
-    "notes":  "تحديث SuperNet 2.5.25 وتحسينات عامة."
+    "version":  "2.5.26",
+    "versionCode":  17,
+    "url":  "https://github.com/22mo/supernet/releases/download/v2.5.26/SuperNet-2.5.26.apk",
+    "notes":  "إضافة اسم ورقم المشترك لطلبات التنصيب وزر إعادة تحميل البرنامج."
 }
